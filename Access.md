@@ -1,1 +1,1 @@
-- [[Dealing with CanShrink logic - invisible and empty fields and labels]]
+- [[CanShrink logic, invisible and empty fields and labels]]
